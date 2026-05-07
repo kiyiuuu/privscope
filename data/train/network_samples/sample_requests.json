@@ -1,0 +1,170 @@
+[
+  {
+    "timestamp": 1700000000.0,
+    "url": "https://api.miniapp.example.com/v1/user/手机号",
+    "host": "api.miniapp.example.com",
+    "path": "/v1/user/手机号",
+    "method": "POST",
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "Bearer eyJhbGci...",
+      "User-Agent": "MicroMessenger/8.0.60"
+    },
+    "query_params": {
+      "appid": "wx1234567890",
+      "version": "1.0.0"
+    },
+    "body": {
+      "手机号": "sample_手机号_value",
+      "user_id": "user_12345",
+      "timestamp": 1700000000
+    }
+  },
+  {
+    "timestamp": 1700000005.0,
+    "url": "https://api.miniapp.example.com/v1/user/位置信息",
+    "host": "api.miniapp.example.com",
+    "path": "/v1/user/位置信息",
+    "method": "POST",
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "Bearer eyJhbGci...",
+      "User-Agent": "MicroMessenger/8.0.60"
+    },
+    "query_params": {
+      "appid": "wx1234567890",
+      "version": "1.0.0"
+    },
+    "body": {
+      "位置信息": "sample_位置信息_value",
+      "user_id": "user_12345",
+      "timestamp": 1700000005
+    }
+  },
+  {
+    "timestamp": 1700000010.0,
+    "url": "https://api.miniapp.example.com/v1/user/设备标识",
+    "host": "api.miniapp.example.com",
+    "path": "/v1/user/设备标识",
+    "method": "POST",
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "Bearer eyJhbGci...",
+      "User-Agent": "MicroMessenger/8.0.60"
+    },
+    "query_params": {
+      "appid": "wx1234567890",
+      "version": "1.0.0"
+    },
+    "body": {
+      "设备标识": "sample_设备标识_value",
+      "user_id": "user_12345",
+      "timestamp": 1700000010
+    }
+  },
+  {
+    "timestamp": 1700000015.0,
+    "url": "https://api.miniapp.example.com/v1/user/身份证号",
+    "host": "api.miniapp.example.com",
+    "path": "/v1/user/身份证号",
+    "method": "POST",
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "Bearer eyJhbGci...",
+      "User-Agent": "MicroMessenger/8.0.60"
+    },
+    "query_params": {
+      "appid": "wx1234567890",
+      "version": "1.0.0"
+    },
+    "body": {
+      "身份证号": "sample_身份证号_value",
+      "user_id": "user_12345",
+      "timestamp": 1700000015
+    }
+  },
+  {
+    "timestamp": 1700000020.0,
+    "url": "https://api.miniapp.example.com/v1/user/通讯录",
+    "host": "api.miniapp.example.com",
+    "path": "/v1/user/通讯录",
+    "method": "POST",
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "Bearer eyJhbGci...",
+      "User-Agent": "MicroMessenger/8.0.60"
+    },
+    "query_params": {
+      "appid": "wx1234567890",
+      "version": "1.0.0"
+    },
+    "body": {
+      "通讯录": "sample_通讯录_value",
+      "user_id": "user_12345",
+      "timestamp": 1700000020
+    }
+  },
+  {
+    "timestamp": 1700000025.0,
+    "url": "https://api.miniapp.example.com/v1/user/相册",
+    "host": "api.miniapp.example.com",
+    "path": "/v1/user/相册",
+    "method": "POST",
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "Bearer eyJhbGci...",
+      "User-Agent": "MicroMessenger/8.0.60"
+    },
+    "query_params": {
+      "appid": "wx1234567890",
+      "version": "1.0.0"
+    },
+    "body": {
+      "相册": "sample_相册_value",
+      "user_id": "user_12345",
+      "timestamp": 1700000025
+    }
+  },
+  {
+    "timestamp": 1700000030.0,
+    "url": "https://api.miniapp.example.com/v1/user/摄像头",
+    "host": "api.miniapp.example.com",
+    "path": "/v1/user/摄像头",
+    "method": "POST",
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "Bearer eyJhbGci...",
+      "User-Agent": "MicroMessenger/8.0.60"
+    },
+    "query_params": {
+      "appid": "wx1234567890",
+      "version": "1.0.0"
+    },
+    "body": {
+      "摄像头": "sample_摄像头_value",
+      "user_id": "user_12345",
+      "timestamp": 1700000030
+    }
+  },
+  {
+    "timestamp": 1700000035.0,
+    "url": "https://api.miniapp.example.com/v1/user/麦克风",
+    "host": "api.miniapp.example.com",
+    "path": "/v1/user/麦克风",
+    "method": "POST",
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "Bearer eyJhbGci...",
+      "User-Agent": "MicroMessenger/8.0.60"
+    },
+    "query_params": {
+      "appid": "wx1234567890",
+      "version": "1.0.0"
+    },
+    "body": {
+      "麦克风": "sample_麦克风_value",
+      "user_id": "user_12345",
+      "timestamp": 1700000035
+    }
+  }
+]

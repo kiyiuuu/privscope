@@ -1,0 +1,272 @@
+[
+  {
+    "timestamp": 1700000000.0,
+    "action_idx": 5,
+    "grid_cell": [
+      9,
+      7
+    ],
+    "tap_coord": [
+      317,
+      690
+    ],
+    "reward": 2.7218362268490353,
+    "page_changed": true,
+    "source_page_hash": 9508,
+    "target_page_hash": 2137,
+    "detections": [
+      {
+        "class_name": "progress_bar",
+        "center": [
+          1049,
+          189
+        ],
+        "ocr_text": "确认",
+        "is_sensitive": false
+      }
+    ]
+  },
+  {
+    "timestamp": 1700000003.0,
+    "action_idx": 25,
+    "grid_cell": [
+      6,
+      14
+    ],
+    "tap_coord": [
+      625,
+      303
+    ],
+    "reward": 47.18495414071941,
+    "page_changed": false,
+    "source_page_hash": 6149,
+    "target_page_hash": 7175,
+    "detections": [
+      {
+        "class_name": "modal",
+        "center": [
+          707,
+          149
+        ],
+        "ocr_text": "",
+        "is_sensitive": false
+      }
+    ]
+  },
+  {
+    "timestamp": 1700000006.0,
+    "action_idx": 45,
+    "grid_cell": [
+      7,
+      16
+    ],
+    "tap_coord": [
+      662,
+      1766
+    ],
+    "reward": 44.87553941304821,
+    "page_changed": false,
+    "source_page_hash": 7375,
+    "target_page_hash": 7127,
+    "detections": [
+      {
+        "class_name": "switch_btn",
+        "center": [
+          33,
+          1150
+        ],
+        "ocr_text": "手机号",
+        "is_sensitive": true
+      }
+    ]
+  },
+  {
+    "timestamp": 1700000009.0,
+    "action_idx": 65,
+    "grid_cell": [
+      13,
+      3
+    ],
+    "tap_coord": [
+      45,
+      1898
+    ],
+    "reward": 33.222745651314916,
+    "page_changed": true,
+    "source_page_hash": 7844,
+    "target_page_hash": 5591,
+    "detections": [
+      {
+        "class_name": "progress_bar",
+        "center": [
+          325,
+          1057
+        ],
+        "ocr_text": "确认",
+        "is_sensitive": false
+      }
+    ]
+  },
+  {
+    "timestamp": 1700000012.0,
+    "action_idx": 85,
+    "grid_cell": [
+      6,
+      18
+    ],
+    "tap_coord": [
+      991,
+      1425
+    ],
+    "reward": 46.45573866012907,
+    "page_changed": false,
+    "source_page_hash": 2212,
+    "target_page_hash": 5532,
+    "detections": [
+      {
+        "class_name": "switch_btn",
+        "center": [
+          350,
+          156
+        ],
+        "ocr_text": "",
+        "is_sensitive": true
+      }
+    ]
+  },
+  {
+    "timestamp": 1700000015.0,
+    "action_idx": 105,
+    "grid_cell": [
+      5,
+      12
+    ],
+    "tap_coord": [
+      335,
+      593
+    ],
+    "reward": 23.03774739385943,
+    "page_changed": false,
+    "source_page_hash": 8593,
+    "target_page_hash": 1132,
+    "detections": [
+      {
+        "class_name": "edit_text",
+        "center": [
+          288,
+          1164
+        ],
+        "ocr_text": "授权登录",
+        "is_sensitive": true
+      }
+    ]
+  },
+  {
+    "timestamp": 1700000018.0,
+    "action_idx": 125,
+    "grid_cell": [
+      4,
+      2
+    ],
+    "tap_coord": [
+      633,
+      440
+    ],
+    "reward": 47.83112524890944,
+    "page_changed": true,
+    "source_page_hash": 9901,
+    "target_page_hash": 4884,
+    "detections": [
+      {
+        "class_name": "card",
+        "center": [
+          803,
+          229
+        ],
+        "ocr_text": "手机号",
+        "is_sensitive": false
+      }
+    ]
+  },
+  {
+    "timestamp": 1700000021.0,
+    "action_idx": 145,
+    "grid_cell": [
+      0,
+      16
+    ],
+    "tap_coord": [
+      324,
+      115
+    ],
+    "reward": 38.50021958456402,
+    "page_changed": false,
+    "source_page_hash": 6096,
+    "target_page_hash": 4207,
+    "detections": [
+      {
+        "class_name": "edit_text",
+        "center": [
+          646,
+          139
+        ],
+        "ocr_text": "授权登录",
+        "is_sensitive": true
+      }
+    ]
+  },
+  {
+    "timestamp": 1700000024.0,
+    "action_idx": 165,
+    "grid_cell": [
+      3,
+      7
+    ],
+    "tap_coord": [
+      975,
+      1307
+    ],
+    "reward": 14.05707180026156,
+    "page_changed": false,
+    "source_page_hash": 8738,
+    "target_page_hash": 6457,
+    "detections": [
+      {
+        "class_name": "progress_bar",
+        "center": [
+          1033,
+          1344
+        ],
+        "ocr_text": "确认",
+        "is_sensitive": true
+      }
+    ]
+  },
+  {
+    "timestamp": 1700000027.0,
+    "action_idx": 185,
+    "grid_cell": [
+      5,
+      1
+    ],
+    "tap_coord": [
+      885,
+      845
+    ],
+    "reward": 40.878589395280244,
+    "page_changed": true,
+    "source_page_hash": 7779,
+    "target_page_hash": 4879,
+    "detections": [
+      {
+        "class_name": "checkbox",
+        "center": [
+          996,
+          1036
+        ],
+        "ocr_text": "",
+        "is_sensitive": false
+      }
+    ]
+  }
+]
